@@ -16,8 +16,8 @@
 
 - **手機 Pushover 通知**：收到標題 `Dog Barking Alert` 的推播，顯示信心度與 `.wav` 檔名。<img width="960" height="700" alt="image" src="https://github.com/user-attachments/assets/2a4269c1-58b6-4679-bda6-edb23ae88a17" />
 
-- **專案構想簡報**：是11/10 報告簡報檔案 [智慧貓砂盆健康檢測.pdf
-]的延伸相關功能 已放於 Repository 中。
+- **專案構想簡報**：  [AIoT 寵物居家吠叫及時偵測與推播.pdf]已放於 Repository 中。
+是報告簡報檔案 [智慧貓砂盆健康檢測.pdf] 的延伸相關功能 
 
 ## 與課程內容的關聯
 - **預訓練模型應用**：直接套用 YAMNet 完成聲音事件分類，快速建立 AI 應用原型。
